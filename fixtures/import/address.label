@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DieCutLabel Version="8.0" Units="twips">
+  <PaperName>30252 Address</PaperName>
+  <ObjectInfo>
+    <AddressObject>
+      <Name>Address</Name>
+      <StyledText><Element><String>Anna Rossi
+Via Roma 1</String><Attributes><Font Family="Helvetica" Size="11"/></Attributes></Element></StyledText>
+    </AddressObject>
+    <Bounds X="100" Y="100" Width="4700" Height="1100"/>
+  </ObjectInfo>
+</DieCutLabel>

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "activeMachineId": null,
+  "machines": [
+    {
+      "id": "macos-local",
+      "name": "macOS (USB locale)",
+      "match": {
+        "transport": "local"
+      },
+      "global": {
+        "xMm": -0.5,
+        "yMm": -2.5
+      },
+      "printers": {}
+    },
+    {
+      "id": "rpi-ipp",
+      "name": "Raspberry Pi (IPP rete)",
+      "match": {
+        "transport": "ipp"
+      },
+      "global": {
+        "xMm": 0,
+        "yMm": 0
+      },
+      "printers": {
+        "*": {
+          "offset": {
+            "xMm": 0,
+            "yMm": 0
+          },
+          "rolls": {
+            "left": {
+              "xMm": 0,
+              "yMm": 0
+            },
+            "right": {
+              "xMm": 1.5,
+              "yMm": 0
+            },
+            "none": {
+              "xMm": 1.5,
+              "yMm": 0
+            }
+          },
+          "media": {}
+        }
+      }
+    }
+  ]
+}

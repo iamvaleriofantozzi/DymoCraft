@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "twin-left",
+  "name": "Twin Turbo · left",
+  "media": {
+    "id": "custom",
+    "widthUm": 13000,
+    "heightUm": 26000,
+    "columns": 2,
+    "columnGapUm": 0,
+    "rowGapUm": 0,
+    "shape": "rectangle"
+  },
+  "objects": [
+    {
+      "id": "marker",
+      "kind": "text",
+      "xUm": 2000,
+      "yUm": 2000,
+      "widthUm": 9000,
+      "heightUm": 8000,
+      "rotationDeg": 0,
+      "locked": false,
+      "value": "{{marker}}",
+      "fontUm": 3000
+    },
+    {
+      "id": "rule",
+      "kind": "line",
+      "xUm": 2000,
+      "yUm": 7500,
+      "widthUm": 10000,
+      "heightUm": 1,
+      "rotationDeg": 0,
+      "locked": false,
+      "value": "",
+      "fontUm": 1000
+    }
+  ],
+  "assets": {},
+  "bindings": [
+    "marker"
+  ],
+  "records": [
+    {
+      "marker": "L1"
+    },
+    {
+      "marker": "L2"
+    }
+  ]
+}

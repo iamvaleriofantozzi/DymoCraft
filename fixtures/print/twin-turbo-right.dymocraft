@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "twin-right",
+  "name": "Twin Turbo · right",
+  "media": {
+    "id": "S0929120",
+    "widthUm": 25000,
+    "heightUm": 25000,
+    "columns": 1,
+    "columnGapUm": 0,
+    "rowGapUm": 0,
+    "shape": "rectangle"
+  },
+  "objects": [
+    {
+      "id": "marker",
+      "kind": "text",
+      "xUm": 2000,
+      "yUm": 2000,
+      "widthUm": 9000,
+      "heightUm": 8000,
+      "rotationDeg": 0,
+      "locked": false,
+      "value": "R",
+      "fontUm": 3000
+    },
+    {
+      "id": "rule",
+      "kind": "line",
+      "xUm": 2000,
+      "yUm": 7500,
+      "widthUm": 10000,
+      "heightUm": 1,
+      "rotationDeg": 0,
+      "locked": false,
+      "value": "",
+      "fontUm": 1000
+    }
+  ],
+  "assets": {},
+  "bindings": []
+}

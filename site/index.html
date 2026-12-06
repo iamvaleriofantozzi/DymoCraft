@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DymoCraft — Free your DYMO printers</title>
+    <meta
+      name="description"
+      content="DymoCraft is a 100% offline desktop label editor built to liberate DYMO thermal printers. Direct USB (CUPS) & LAN (IPP/IPPS) printing on macOS."
+    />
+    <meta property="og:title" content="DymoCraft — Free your DYMO printers" />
+    <meta
+      property="og:description"
+      content="100% offline desktop label editor for DYMO printers. USB (CUPS), LAN (IPP/IPPS), Twin Turbo & millimeter-precision calibration."
+    />
+    <meta property="og:image" content="https://iamvaleriofantozzi.github.io/DymoCraft/assets/hero-dymocraft.png" />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --bg-alt: #f5f5f7;
+        --surface: #f5f5f7;
+        --surface-elevated: #ffffff;
+        --nav-bg: rgba(255, 255, 255, 0.72);
+        --nav-border: rgba(0, 0, 0, 0.08);
+        --text: #1d1d1f;
+        --text-secondary: #6e6e73;
+        --accent: #0071e3;
+        --accent-hover: #0077ed;
+        --accent-active: #0066cc;
+        --pill-bg: rgba(0, 0, 0, 0.045);
+        --pill-hover: rgba(0, 0, 0, 0.08);
+        --card-border: rgba(0, 0, 0, 0.04);
+        --shadow-hero: 0 28px 70px rgba(0, 0, 0, 0.14), 0 4px 16px rgba(0, 0, 0, 0.06);
+        --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.04);
+        --radius-xl: 28px;
+        --radius-lg: 22px;
+        --radius-pill: 980px;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #000000;
+          --bg-alt: #111113;
+          --surface: #161618;
+          --surface-elevated: #1c1c1e;
+          --nav-bg: rgba(22, 22, 23, 0.72);
+          --nav-border: rgba(255, 255, 255, 0.12);
+          --text: #f5f5f7;
+          --text-secondary: #a1a1a6;
+          --accent: #0a84ff;
+          --accent-hover: #2997ff;
+          --accent-active: #0071e3;
+          --pill-bg: rgba(255, 255, 255, 0.08);
+          --pill-hover: rgba(255, 255, 255, 0.14);
+          --card-border: rgba(255, 255, 255, 0.08);
+          --shadow-hero: 0 32px 80px rgba(0, 0, 0, 0.7), 0 4px 20px rgba(0, 0, 0, 0.4);
+          --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.35);
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, sans-serif;
+        font-size: 17px;
+        line-height: 1.47059;
+        letter-spacing: -0.022em;
+        color: var(--text);
+        background: var(--bg);
+      }
+
+      /* Translucent Apple Navigation Bar */
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        height: 52px;
+        background: var(--nav-bg);
+        backdrop-filter: saturate(180%) blur(20px);
+        -webkit-backdrop-filter: saturate(180%) blur(20px);
+        border-bottom: 1px solid var(--nav-border);
+      }
+
+      .nav-inner {
+        max-width: 1024px;
+        height: 100%;
+        margin: 0 auto;
+        padding: 0 22px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .nav-brand {
+        font-size: 19px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        color: var(--text);
+        text-decoration: none;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .nav-link {
+        font-size: 12px;
+        font-weight: 400;
+        letter-spacing: 0.01em;
+        color: var(--text-secondary);
+        text-decoration: none;
+        transition: color 160ms ease;
+      }
+
+      .nav-link:hover {
+        color: var(--text);
+      }
+
+      .nav-cta {
+        font-size: 12px;
+        font-weight: 500;
+        padding: 5px 12px;
+        border-radius: var(--radius-pill);
+        background: var(--accent);
+        color: #ffffff;
+        text-decoration: none;
+        transition: background 140ms ease, transform 100ms ease-out;
+      }
+
+      .nav-cta:hover {
+        background: var(--accent-hover);
+      }
+
+      .nav-cta:active {
+        transform: scale(0.96);
+        background: var(--accent-active);
+      }
+
+      /* Hero Section */
+      .hero {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 76px 24px 64px;
+        text-align: center;
+      }
+
+      .eyebrow {
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        color: var(--accent);
+        margin: 0 0 12px;
+      }
+
+      .display {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+        font-size: clamp(2.6rem, 6.2vw, 4.5rem);
+        font-weight: 700;
+        line-height: 1.05;
+        letter-spacing: -0.032em;
+        font-optical-sizing: auto;
+        margin: 0 auto 20px;
+        max-width: 16ch;
+      }
+
+      .lead {
+        font-size: clamp(1.12rem, 2vw, 1.38rem);
+        font-weight: 400;
+        line-height: 1.42;
+        letter-spacing: -0.014em;
+        color: var(--text-secondary);
+        max-width: 58ch;
+        margin: 0 auto 32px;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        margin-bottom: 24px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 13px 26px;
+        border-radius: var(--radius-pill);
+        font-size: 16px;
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        text-decoration: none;
+        cursor: pointer;
+        border: none;
+        transition: background 150ms ease, color 150ms ease, transform 100ms ease-out;
+      }
+
+      .btn:active {
+        transform: scale(0.97);
+      }
+
+      .btn-primary {
+        background: var(--accent);
+        color: #ffffff;
+      }
+
+      .btn-primary:hover {
+        background: var(--accent-hover);
+      }
+
+      .btn-secondary {
+        background: var(--pill-bg);
+        color: var(--text);
+      }
+
+      .btn-secondary:hover {
+        background: var(--pill-hover);
+      }
+
+      /* Interactive Homebrew Pill */
+      .brew-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 9px 16px;
+        border-radius: var(--radius-pill);
+        background: var(--pill-bg);
+        color: var(--text-secondary);
+        font-family: ui-monospace, "SF Mono", Menlo, monospace;
+        font-size: 13px;
+        letter-spacing: 0;
+        border: 1px solid var(--card-border);
+        cursor: pointer;
+        transition: background 140ms ease, transform 100ms ease-out, color 140ms ease;
+      }
+
+      .brew-pill:hover {
+        background: var(--pill-hover);
+        color: var(--text);
+      }
+
+      .brew-pill:active {
+        transform: scale(0.97);
+      }
+
+      .brew-status {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--accent);
+        padding-left: 6px;
+        border-left: 1px solid var(--nav-border);
+      }
+
+      .hero-media {
+        margin: 52px auto 0;
+        max-width: 1020px;
+      }
+
+      .hero-media img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: var(--radius-xl);
+        box-shadow: var(--shadow-hero);
+      }
+
+      /* Sections */
+      .section {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 80px 24px;
+      }
+
+      .section-header {
+        text-align: center;
+        max-width: 680px;
+        margin: 0 auto 48px;
+      }
+
+      .section-title {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+        font-size: clamp(1.9rem, 4vw, 2.9rem);
+        font-weight: 700;
+        line-height: 1.08;
+        letter-spacing: -0.026em;
+        margin: 0 0 14px;
+      }
+
+      .section-sub {
+        font-size: 19px;
+        line-height: 1.45;
+        color: var(--text-secondary);
+        margin: 0;
+      }
+
+      /* Bento Grid */
+      .bento {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 20px;
+      }
+
+      .card {
+        grid-column: span 4;
+        background: var(--surface);
+        border: 1px solid var(--card-border);
+        border-radius: var(--radius-lg);
+        padding: 32px;
+        box-shadow: var(--shadow-card);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .card-wide {
+        grid-column: span 12;
+        padding: 36px 36px 0;
+        overflow: hidden;
+      }
+
+      .card-half {
+        grid-column: span 6;
+      }
+
+      .card-eyebrow {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
+        color: var(--text-secondary);
+        margin: 0 0 10px;
+      }
+
+      .card h3 {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+        font-size: 24px;
+        font-weight: 600;
+        line-height: 1.18;
+        letter-spacing: -0.02em;
+        margin: 0 0 10px;
+      }
+
+      .card p {
+        font-size: 15px;
+        line-height: 1.5;
+        color: var(--text-secondary);
+        margin: 0;
+      }
+
+      .card-wide-media {
+        margin-top: 28px;
+        border-radius: 14px 14px 0 0;
+        overflow: hidden;
+        box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.08);
+      }
+
+      .card-wide-media img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      /* Downloads Strip */
+      .downloads {
+        background: var(--surface);
+        border: 1px solid var(--card-border);
+        border-radius: var(--radius-xl);
+        padding: 48px 36px;
+        text-align: center;
+      }
+
+      .download-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        max-width: 780px;
+        margin: 32px auto 24px;
+      }
+
+      .dl-tile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 16px;
+        border-radius: 16px;
+        background: var(--surface-elevated);
+        border: 1px solid var(--card-border);
+        text-decoration: none;
+        color: var(--text);
+        transition: transform 140ms ease-out, border-color 150ms ease;
+      }
+
+      .dl-tile:hover {
+        border-color: var(--accent);
+      }
+
+      .dl-tile:active {
+        transform: scale(0.97);
+      }
+
+      .dl-name {
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+
+      .dl-meta {
+        font-size: 13px;
+        color: var(--text-secondary);
+      }
+
+      .gatekeeper {
+        font-size: 13px;
+        color: var(--text-secondary);
+        max-width: 58ch;
+        margin: 16px auto 0;
+      }
+
+      /* Footer */
+      footer {
+        max-width: 1024px;
+        margin: 0 auto;
+        padding: 28px 24px 56px;
+        border-top: 1px solid var(--nav-border);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 13px;
+        color: var(--text-secondary);
+      }
+
+      footer a {
+        color: var(--text);
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        text-decoration: underline;
+      }
+
+      /* Subtle scroll reveal */
+      .reveal {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: opacity 500ms cubic-bezier(0.22, 1, 0.36, 1), transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .reveal.visible {
+        opacity: 1;
+        transform: none;
+      }
+
+      /* Responsive */
+      @media (max-width: 860px) {
+        .card,
+        .card-half {
+          grid-column: span 12;
+        }
+        .download-grid {
+          grid-template-columns: 1fr;
+        }
+        .nav-links .nav-link {
+          display: none;
+        }
+      }
+
+      /* Apple Accessibility & Reduced Motion / Transparency / Contrast */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .reveal {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+        .btn,
+        .nav-cta,
+        .brew-pill,
+        .dl-tile,
+        .card {
+          transition: none;
+        }
+        .btn:active,
+        .nav-cta:active,
+        .brew-pill:active,
+        .dl-tile:active {
+          transform: none;
+        }
+      }
+
+      @media (prefers-reduced-transparency: reduce) {
+        .nav {
+          background: var(--bg);
+          backdrop-filter: none;
+          -webkit-backdrop-filter: none;
+        }
+      }
+
+      @media (prefers-contrast: more) {
+        .card,
+        .downloads,
+        .dl-tile,
+        .brew-pill {
+          border-color: var(--text-secondary);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="nav" aria-label="Primary">
+      <div class="nav-inner">
+        <a class="nav-brand" href="#">DymoCraft</a>
+        <div class="nav-links">
+          <a class="nav-link" href="#features">Features</a>
+          <a class="nav-link" href="#download">Download</a>
+          <a class="nav-link" href="https://github.com/iamvaleriofantozzi/DymoCraft">GitHub</a>
+          <a class="nav-cta" href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/latest">Download</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">DymoCraft 0.1 · 100% Offline for macOS</p>
+        <h1 class="display">Free your DYMO printers.</h1>
+        <p class="lead">
+          A native desktop label editor built with Tauri and Rust. Design true-to-scale labels, calibrate offsets to the
+          fraction of a millimeter, and print over USB or your local network — with zero accounts and zero cloud lock-in.
+        </p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/latest">
+            Download for macOS
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/iamvaleriofantozzi/DymoCraft">View on GitHub</a>
+        </div>
+
+        <button class="brew-pill" id="brewCopy" type="button" aria-label="Copy Homebrew install command">
+          <span>brew install --cask iamvaleriofantozzi/tap/dymocraft</span>
+          <span class="brew-status" id="brewStatus">Copy</span>
+        </button>
+
+        <div class="hero-media reveal">
+          <img
+            src="assets/hero-dymocraft.png"
+            alt="DymoCraft running on a MacBook Pro next to a DYMO LabelWriter 450 Twin Turbo"
+          />
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section-header reveal">
+          <h2 class="section-title">Designed for precision. Built for speed.</h2>
+          <p class="section-sub">
+            Everything you need to keep your DYMO hardware fast, accurate, and completely under your control.
+          </p>
+        </div>
+
+        <div class="bento">
+          <article class="card card-wide reveal">
+            <div>
+              <p class="card-eyebrow">Visual Canvas</p>
+              <h3>True-to-scale die-cut editing.</h3>
+              <p>
+                See exact label geometry, rounded corners, 90° rotation, and 2-up layouts before a single millimeter of
+                paper leaves the roll.
+              </p>
+            </div>
+            <div class="card-wide-media">
+              <img src="assets/screenshot-editor.png" alt="DymoCraft label editor interface" />
+            </div>
+          </article>
+
+          <article class="card card-half reveal">
+            <div>
+              <p class="card-eyebrow">Connectivity</p>
+              <h3>USB and LAN printing.</h3>
+              <p>
+                Print directly through macOS CUPS or discover network queues automatically over IPP/IPPS with mDNS and
+                Bonjour — ideal for a Raspberry Pi print server.
+              </p>
+            </div>
+          </article>
+
+          <article class="card card-half reveal">
+            <div>
+              <p class="card-eyebrow">Hardware Control</p>
+              <h3>Twin Turbo ready.</h3>
+              <p>
+                Switch seamlessly between Left and Right rolls, trigger label feed directly from the app, and store
+                hierarchical print offsets per printer and media.
+              </p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div>
+              <p class="card-eyebrow">Migration</p>
+              <h3>Legacy import.</h3>
+              <p>Open existing .label and .dymo files, or merge variable data directly from CSV and Excel sheets.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div>
+              <p class="card-eyebrow">Imaging</p>
+              <h3>Thermal-ready graphics.</h3>
+              <p>Built-in thermal dithering, native macOS background removal, and crisp barcodes &amp; QR codes.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div>
+              <p class="card-eyebrow">Output</p>
+              <h3>Exact 1:1 PDF export.</h3>
+              <p>Export print-ready PDFs with exact physical label dimensions and zero scaling surprises.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="download">
+        <div class="downloads reveal">
+          <p class="eyebrow">Release v0.1.0</p>
+          <h2 class="section-title">Get DymoCraft for macOS.</h2>
+          <p class="section-sub">Choose the Universal installer or the build tailored to your Mac architecture.</p>
+
+          <div class="download-grid">
+            <a
+              class="dl-tile"
+              href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v0.1.0/DymoCraft_0.1.0_universal.dmg"
+            >
+              <span class="dl-name">Universal (.dmg)</span>
+              <span class="dl-meta">Apple Silicon + Intel · 8.6 MB</span>
+            </a>
+            <a
+              class="dl-tile"
+              href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v0.1.0/DymoCraft_0.1.0_aarch64.dmg"
+            >
+              <span class="dl-name">Apple Silicon (.dmg)</span>
+              <span class="dl-meta">M1 / M2 / M3 / M4 · 4.2 MB</span>
+            </a>
+            <a
+              class="dl-tile"
+              href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v0.1.0/DymoCraft_0.1.0_x64.dmg"
+            >
+              <span class="dl-name">Intel Mac (.dmg)</span>
+              <span class="dl-meta">x86_64 · 4.6 MB</span>
+            </a>
+          </div>
+
+          <p class="gatekeeper">
+            Community builds are ad-hoc signed. If macOS warns about an unidentified developer, right-click
+            <strong>DymoCraft.app → Open</strong> or allow it in <strong>System Settings → Privacy &amp; Security</strong>.
+            Verify checksums in
+            <a href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v0.1.0/SHA256SUMS">SHA256SUMS</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>
+        Made by <a href="https://github.com/iamvaleriofantozzi"><strong>iamvaleriofantozzi</strong></a>
+      </span>
+      <span>
+        Licensed under
+        <a href="https://github.com/iamvaleriofantozzi/DymoCraft/blob/main/LICENSE">PolyForm Noncommercial 1.0.0</a>
+      </span>
+    </footer>
+
+    <script>
+      const brewBtn = document.getElementById("brewCopy");
+      const brewStatus = document.getElementById("brewStatus");
+      brewBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText("brew install --cask iamvaleriofantozzi/tap/dymocraft");
+          brewStatus.textContent = "Copied";
+          setTimeout(() => (brewStatus.textContent = "Copy"), 1800);
+        } catch {
+          brewStatus.textContent = "Select";
+        }
+      });
+
+      const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!prefersReduced && "IntersectionObserver" in window) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                io.unobserve(entry.target);
+              }
+            }
+          },
+          { threshold: 0.12 }
+        );
+        document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+      } else {
+        document.querySelectorAll(".reveal").forEach((el) => el.classList.add("visible"));
+      }
+    </script>
+  </body>
+</html>

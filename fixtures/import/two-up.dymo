@@ -1,0 +1,5 @@
+<DieCutLabel Version="8.0" Units="twips">
+  <PaperName>30333 2-up</PaperName>
+  <ObjectInfo><TextObject><Name>L1</Name><StyledText><Element><String>L1</String></Element></StyledText></TextObject><Bounds X="0" Y="0" Width="500" Height="500"/></ObjectInfo>
+  <ObjectInfo><TextObject><Name>L2</Name><StyledText><Element><String>L2</String></Element></StyledText></TextObject><Bounds X="500" Y="0" Width="500" Height="500"/></ObjectInfo>
+</DieCutLabel>

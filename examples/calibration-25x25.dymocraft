@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "cal-25x25-s0929120",
+  "name": "Calibrazione 25x25",
+  "orientation": "native",
+  "media": {
+    "id": "S0929120",
+    "widthUm": 25000,
+    "heightUm": 25000,
+    "columns": 1,
+    "columnGapUm": 0,
+    "rowGapUm": 3000,
+    "shape": "rectangle"
+  },
+  "objects": [
+    {
+      "id": "cal-outer",
+      "kind": "shape",
+      "shape": "rectangle",
+      "xUm": 3000,
+      "yUm": 3000,
+      "widthUm": 19000,
+      "heightUm": 19000,
+      "rotationDeg": 0,
+      "locked": false,
+      "value": "",
+      "fontUm": 2000
+    },
+    {
+      "id": "cal-inner",
+      "kind": "shape",
+      "shape": "rectangle",
+      "xUm": 6000,
+      "yUm": 6000,
+      "widthUm": 13000,
+      "heightUm": 13000,
+      "rotationDeg": 0,
+      "locked": false,
+      "value": "",
+      "fontUm": 2000
+    },
+    {
+      "id": "cal-cross-h",
+      "kind": "line",
+      "xUm": 3000,
+      "yUm": 12500,
+      "widthUm": 19000,
+      "heightUm": 1,
+      "rotationDeg": 0,
+      "locked": false,
+      "value": "",
+      "fontUm": 2000
+    },
+    {
+      "id": "cal-cross-v",
+      "kind": "line",
+      "xUm": 12500,
+      "yUm": 3000,
+      "widthUm": 1,
+      "heightUm": 19000,
+      "rotationDeg": 0,
+      "locked": false,
+      "value": "",
+      "fontUm": 2000
+    },
+    {
+      "id": "cal-top-label",
+      "kind": "text",
+      "xUm": 6000,
+      "yUm": 3300,
+      "widthUm": 13000,
+      "heightUm": 2400,
+      "rotationDeg": 0,
+      "locked": false,
+      "value": "TOP (3mm)",
+      "fontUm": 1700,
+      "fontFamily": "sans",
+      "fontWeight": "bold",
+      "textAlign": "center"
+    },
+    {
+      "id": "cal-bot-label",
+      "kind": "text",
+      "xUm": 6000,
+      "yUm": 19500,
+      "widthUm": 13000,
+      "heightUm": 2400,
+      "rotationDeg": 0,
+      "locked": false,
+      "value": "BOT (3mm)",
+      "fontUm": 1700,
+      "fontFamily": "sans",
+      "fontWeight": "bold",
+      "textAlign": "center"
+    }
+  ],
+  "assets": {},
+  "bindings": []
+}

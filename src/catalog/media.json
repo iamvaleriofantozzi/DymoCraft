@@ -1,0 +1,2317 @@
+[
+  {
+    "id": "16953",
+    "names": [
+      "D1® Flexible Black on White"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "16955",
+    "names": [
+      "D1® Permanent Black on White"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1744907",
+    "names": [
+      "Extra Large Shipping"
+    ],
+    "widthUm": 152400,
+    "heightUm": 101600,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-4xl"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "4 x 6\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1763982",
+    "names": [
+      "Large Shipping"
+    ],
+    "widthUm": 101600,
+    "heightUm": 58738,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 5/16 x 4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1933081",
+    "names": [
+      "Shelving"
+    ],
+    "widthUm": 88900,
+    "heightUm": 25400,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 x 3 1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1933083",
+    "names": [
+      "Square (Durable)"
+    ],
+    "widthUm": 25400,
+    "heightUm": 25400,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 x 1\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1933084",
+    "names": [
+      "Medium (Durable)"
+    ],
+    "widthUm": 57150,
+    "heightUm": 31750,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 1/4 x 2 1/4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1933085",
+    "names": [
+      "Barcode/DYMO File"
+    ],
+    "widthUm": 63500,
+    "heightUm": 19050,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "3/4 x 2 1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1933086",
+    "names": [
+      "Extra Large Shipping (Durable)"
+    ],
+    "widthUm": 152400,
+    "heightUm": 101600,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-4xl"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "4 x 6\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1933087",
+    "names": [
+      "Large Lever Arch (Durable)",
+      "Confirmation (Durable)"
+    ],
+    "widthUm": 190500,
+    "heightUm": 58738,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 5/16 x 7 1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1933088",
+    "names": [
+      "Large Shipping (Durable)"
+    ],
+    "widthUm": 101600,
+    "heightUm": 58738,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 5/16 x 4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1976411",
+    "names": [
+      "Small (Durable)"
+    ],
+    "widthUm": 53975,
+    "heightUm": 25400,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 x 2/1/8\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1978364",
+    "names": [
+      "D1® Durable Black on White",
+      "D1® Permanent Black on White"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo",
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1978365",
+    "names": [
+      "D1® Durable White on Black"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo",
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1978366",
+    "names": [
+      "D1® Durable White on Red"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo",
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1978367",
+    "names": [
+      "D1® Durable Black on Orange"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo",
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "1983172",
+    "names": [
+      "Large Address Labels"
+    ],
+    "aliases": [],
+    "widthUm": 36000,
+    "heightUm": 89000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "36 × 89 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "1983173",
+    "names": [
+      "Standard Address Labels"
+    ],
+    "aliases": [],
+    "widthUm": 28000,
+    "heightUm": 89000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "28 × 89 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2093091",
+    "names": [
+      "Standard Address Labels Multipack"
+    ],
+    "aliases": [],
+    "widthUm": 28000,
+    "heightUm": 89000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "28 × 89 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2093092",
+    "names": [
+      "Shipping / Name Badge Labels Multipack"
+    ],
+    "aliases": [],
+    "widthUm": 54000,
+    "heightUm": 101000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "54 × 101 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2093093",
+    "names": [
+      "Large Address Labels Multipack"
+    ],
+    "aliases": [],
+    "widthUm": 36000,
+    "heightUm": 89000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "36 × 89 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2093094",
+    "names": [
+      "Large Multi-Purpose Labels Multipack"
+    ],
+    "aliases": [],
+    "widthUm": 32000,
+    "heightUm": 57000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "32 × 57 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2093095",
+    "names": [
+      "Large Multi-Purpose Labels Multipack"
+    ],
+    "aliases": [],
+    "widthUm": 32000,
+    "heightUm": 57000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "32 × 57 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2133400",
+    "names": [
+      "Shipping / Name Badge Labels Yellow"
+    ],
+    "aliases": [],
+    "widthUm": 54000,
+    "heightUm": 101000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "54 × 101 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2166659",
+    "names": [
+      "Extra Large Shipping Labels DHL Multipack*"
+    ],
+    "aliases": [],
+    "widthUm": 102000,
+    "heightUm": 210000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "102 × 210 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2177563",
+    "names": [
+      "Large Return Address Labels Multipack"
+    ],
+    "aliases": [],
+    "widthUm": 25000,
+    "heightUm": 54000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "25 × 54 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2177564",
+    "names": [
+      "Large Return Address Labels Multipack"
+    ],
+    "aliases": [],
+    "widthUm": 25000,
+    "heightUm": 54000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "25 × 54 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2177565",
+    "names": [
+      "Extra Large Shipping Labels DHL Multipack*"
+    ],
+    "aliases": [],
+    "widthUm": 102000,
+    "heightUm": 210000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "102 × 210 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2187329",
+    "names": [
+      "Stock Rotation Labels"
+    ],
+    "aliases": [],
+    "widthUm": 70000,
+    "heightUm": 54000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "70 × 54 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2191635",
+    "names": [
+      "Price Tag Labels"
+    ],
+    "aliases": [],
+    "widthUm": 10000,
+    "heightUm": 19000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "10 × 19 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "2191636",
+    "names": [
+      "Receipt Paper Roll"
+    ],
+    "aliases": [],
+    "widthUm": 57000,
+    "heightUm": 91000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "57 × 91 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "30251",
+    "names": [
+      "Address"
+    ],
+    "widthUm": 88900,
+    "heightUm": 28575,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 1/8 x 3 1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30252",
+    "names": [
+      "Address"
+    ],
+    "widthUm": 88900,
+    "heightUm": 28575,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 1/8 x 3 1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30254",
+    "names": [
+      "Address Clear"
+    ],
+    "widthUm": 88900,
+    "heightUm": 28575,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 1/8 x 3 1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30256",
+    "names": [
+      "Large Shipping"
+    ],
+    "widthUm": 101600,
+    "heightUm": 58738,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 5/16 x 4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30270",
+    "names": [
+      "Continuous Non-Adhesive"
+    ],
+    "widthUm": null,
+    "heightUm": 57150,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 1/4\" x 300 ft",
+    "status": "unverified"
+  },
+  {
+    "id": "30299",
+    "names": [
+      "Price Tag (2-up) - only US"
+    ],
+    "widthUm": 19050,
+    "heightUm": 9525,
+    "columns": 2,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "3/8 x 3/4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30320",
+    "names": [
+      "Address",
+      "(discontinued)               Address"
+    ],
+    "widthUm": 88900,
+    "heightUm": 28575,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 1/8 x 3 1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30321",
+    "names": [
+      "Large Address"
+    ],
+    "widthUm": 88900,
+    "heightUm": 35560,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 4/10 x 3 1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30323",
+    "names": [
+      "Shipping"
+    ],
+    "widthUm": 101600,
+    "heightUm": 53975,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 1/8 x 4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30324",
+    "names": [
+      "Large"
+    ],
+    "widthUm": 69850,
+    "heightUm": 53975,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 1/8 x 2 3/4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30326",
+    "names": [
+      "Video Top"
+    ],
+    "widthUm": 78740,
+    "heightUm": 45720,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 4/5 x 3 1/10\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30327",
+    "names": [
+      "File Folder"
+    ],
+    "widthUm": 87312,
+    "heightUm": 14288,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "9/16 x 3 7/16\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30330",
+    "names": [
+      "Return Address"
+    ],
+    "widthUm": 50800,
+    "heightUm": 19050,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "3/4 x 2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30332",
+    "names": [
+      "Square"
+    ],
+    "widthUm": 25400,
+    "heightUm": 25400,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 x 1\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30333",
+    "names": [
+      "Extra Small (2-up)"
+    ],
+    "widthUm": 12700,
+    "heightUm": 25400,
+    "columns": 2,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2 x 1\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30334",
+    "names": [
+      "Medium"
+    ],
+    "widthUm": 57150,
+    "heightUm": 31750,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 1/4 x 2 1/4",
+    "status": "unverified"
+  },
+  {
+    "id": "30336",
+    "names": [
+      "Small"
+    ],
+    "widthUm": 53975,
+    "heightUm": 25400,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 x 2 1/8\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30340",
+    "names": [
+      "Address"
+    ],
+    "widthUm": 88900,
+    "heightUm": 28575,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 1/8 x 3 1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30347",
+    "names": [
+      "Book Spine Label"
+    ],
+    "widthUm": 38100,
+    "heightUm": 25400,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1 x 1/1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30370",
+    "names": [
+      "Removable (removable adhesive)"
+    ],
+    "widthUm": 58738,
+    "heightUm": 50800,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 x 2 5/16\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30373",
+    "names": [
+      "Price Tag"
+    ],
+    "widthUm": 22225,
+    "heightUm": 23812,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "15/16 x 7/8\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30374",
+    "names": [
+      "Appointment/Business Card (Non-Adhesive)"
+    ],
+    "widthUm": 88900,
+    "heightUm": 50800,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 x 3 1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30578",
+    "names": [
+      "Return Address"
+    ],
+    "widthUm": 50800,
+    "heightUm": 19050,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "3/4 x 2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30856",
+    "names": [
+      "Name Badge Non-Adhesive"
+    ],
+    "widthUm": 106362,
+    "heightUm": 61912,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 7/16 x 4 3/16\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30857",
+    "names": [
+      "Name Badge"
+    ],
+    "widthUm": 101600,
+    "heightUm": 57150,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 1/4 x 4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "30911",
+    "names": [
+      "Time Expiring Name Badge Labels"
+    ],
+    "widthUm": 101600,
+    "heightUm": 57150,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-5xl",
+      "lw-550",
+      "lw-550-turbo",
+      "lw-450-twin",
+      "lw-450-duo",
+      "lw-450",
+      "lw-450-turbo",
+      "lw-4xl",
+      "lw-wireless"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "2 1/4 x 4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "40910",
+    "names": [
+      "D1® Standard Black on Clear"
+    ],
+    "widthUm": null,
+    "heightUm": 9000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "3/8\"",
+    "status": "unverified"
+  },
+  {
+    "id": "41913",
+    "names": [
+      "D1® Standard Black on White"
+    ],
+    "widthUm": null,
+    "heightUm": 9000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo",
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "3/8\"",
+    "status": "unverified"
+  },
+  {
+    "id": "43613",
+    "names": [
+      "D1® Standard Black on White"
+    ],
+    "widthUm": null,
+    "heightUm": 6000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45010",
+    "names": [
+      "D1® Standard Black on Clear"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo",
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45013",
+    "names": [
+      "D1® Standard Black on White"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo",
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45014",
+    "names": [
+      "D1® Standard Blue on White"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo",
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45015",
+    "names": [
+      "D1® Standard Red on White"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45016",
+    "names": [
+      "D1® Standard Black on Blue"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45017",
+    "names": [
+      "D1® Standard Black on Red"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45018",
+    "names": [
+      "D1® Standard Black on Yellow"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo",
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45019",
+    "names": [
+      "D1® Standard Black on Green"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45020",
+    "names": [
+      "D1® Standard White on Clear"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45021",
+    "names": [
+      "D1® Standard White on Black"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45800",
+    "names": [
+      "D1® Standard Black on Clear"
+    ],
+    "widthUm": null,
+    "heightUm": 19000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "3/4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "45803",
+    "names": [
+      "D1® Standard Black on White"
+    ],
+    "widthUm": null,
+    "heightUm": 19000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo",
+      "lm-500ts",
+      "lm-420p"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "3/4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "53713",
+    "names": [
+      "D1® Standard Black on White"
+    ],
+    "widthUm": null,
+    "heightUm": 24000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1\"",
+    "status": "unverified"
+  },
+  {
+    "id": "53718",
+    "names": [
+      "D1® Standard Black on Yellow"
+    ],
+    "widthUm": null,
+    "heightUm": 24000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lw-450-duo"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/lw-compatibility-2023-enpdf",
+    "publishedSize": "1\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0718040",
+    "names": [
+      "D1® Flexible Black on White"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0720550",
+    "names": [
+      "D1® Standard Red on White"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0720560",
+    "names": [
+      "D1® Standard Black on Blue"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0720570",
+    "names": [
+      "D1® Standard Black on Red"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0720590",
+    "names": [
+      "D1® Standard Black on Green"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0720600",
+    "names": [
+      "D1® Standard White on Clear"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0720610",
+    "names": [
+      "D1® Standard White on Black"
+    ],
+    "widthUm": null,
+    "heightUm": 12000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "1/2\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0720670",
+    "names": [
+      "D1® Standard Black on Clear"
+    ],
+    "widthUm": null,
+    "heightUm": 9000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "3/8\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0720780",
+    "names": [
+      "D1® Standard Black on White"
+    ],
+    "widthUm": null,
+    "heightUm": 6000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts",
+      "lm-420p",
+      "lm-280"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "1/4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0720820",
+    "names": [
+      "D1® Standard Black on Clear"
+    ],
+    "widthUm": null,
+    "heightUm": 19000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts",
+      "lm-420p"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "3/4\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0720930",
+    "names": [
+      "D1® Standard Black on White"
+    ],
+    "widthUm": null,
+    "heightUm": 24000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "1\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0720980",
+    "names": [
+      "D1® Standard Black on Yellow"
+    ],
+    "widthUm": null,
+    "heightUm": 24000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "continuous",
+    "material": "d1",
+    "models": [
+      "lm-500ts"
+    ],
+    "source": "https://s7d1.scene7.com/is/content/NewellBrands/labelmanager-tapes-2023-v1pdf",
+    "publishedSize": "1\"",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722360",
+    "names": [
+      "Standard Address Labels Multipack"
+    ],
+    "aliases": [],
+    "widthUm": 28000,
+    "heightUm": 89000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "28 × 89 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722370",
+    "names": [
+      "Standard Address Labels"
+    ],
+    "aliases": [],
+    "widthUm": 28000,
+    "heightUm": 89000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "28 × 89 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722390",
+    "names": [
+      "Large Address Labels Multipack"
+    ],
+    "aliases": [],
+    "widthUm": 36000,
+    "heightUm": 89000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "36 × 89 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722400",
+    "names": [
+      "Large Address Labels"
+    ],
+    "aliases": [],
+    "widthUm": 36000,
+    "heightUm": 89000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "36 × 89 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722410",
+    "names": [
+      "Large Return Address Labels Multipack"
+    ],
+    "aliases": [],
+    "widthUm": 36000,
+    "heightUm": 89000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "36 × 89 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722420",
+    "names": [
+      "Shipping / Name Badge Labels Multipack"
+    ],
+    "aliases": [],
+    "widthUm": 54000,
+    "heightUm": 101000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "54 × 101 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722430",
+    "names": [
+      "Shipping / Name Badge Labels"
+    ],
+    "aliases": [],
+    "widthUm": 54000,
+    "heightUm": 101000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "54 × 101 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722440",
+    "names": [
+      "Large Multi-Purpose Labels"
+    ],
+    "aliases": [],
+    "widthUm": 54000,
+    "heightUm": 70000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "54 × 70 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722460",
+    "names": [
+      "Suspension File Labels"
+    ],
+    "aliases": [],
+    "widthUm": 12000,
+    "heightUm": 50000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "12 × 50 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722470",
+    "names": [
+      "Small Lever Arch File Labels"
+    ],
+    "aliases": [],
+    "widthUm": 38000,
+    "heightUm": 190000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "38 × 190 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722480",
+    "names": [
+      "Large Lever Arch File Labels"
+    ],
+    "aliases": [],
+    "widthUm": 59000,
+    "heightUm": 190000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "59 × 190 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722520",
+    "names": [
+      "Large Return Address Labels"
+    ],
+    "aliases": [
+      "11352"
+    ],
+    "widthUm": 25000,
+    "heightUm": 54000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "25 × 54 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722530",
+    "names": [
+      "Multiuso (2-up)"
+    ],
+    "aliases": [
+      "11353"
+    ],
+    "widthUm": 13000,
+    "heightUm": 25000,
+    "columns": 2,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "13 × 25 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722540",
+    "names": [
+      "Multi-Purpose Labels"
+    ],
+    "aliases": [
+      "11354"
+    ],
+    "widthUm": 32000,
+    "heightUm": 57000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "32 × 57 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722550",
+    "names": [
+      "Multi-Purpose Labels"
+    ],
+    "aliases": [
+      "11355"
+    ],
+    "widthUm": 19000,
+    "heightUm": 51000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "19 × 51 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0722560",
+    "names": [
+      "Small Name Badge Labels"
+    ],
+    "aliases": [
+      "11356"
+    ],
+    "widthUm": 41000,
+    "heightUm": 89000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "41 × 89 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0904980",
+    "names": [
+      "Extra Large Shipping Labels"
+    ],
+    "aliases": [],
+    "widthUm": 104000,
+    "heightUm": 159000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "104 × 159 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0929100",
+    "names": [
+      "Appointment / Name Badge Cards"
+    ],
+    "aliases": [],
+    "widthUm": 51000,
+    "heightUm": 89000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "51 × 89 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0929120",
+    "names": [
+      "Quadrata"
+    ],
+    "widthUm": 25000,
+    "heightUm": 25000,
+    "columns": 1,
+    "columnGapUm": 0,
+    "rowGapUm": 0,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [
+      "lw-450-twin"
+    ],
+    "source": "Identificazione del supporto e driver locale",
+    "publishedSize": "25 × 25 mm",
+    "status": "unverified"
+  },
+  {
+    "id": "S0947420",
+    "names": [
+      "High Capacity Shipping Labels"
+    ],
+    "aliases": [],
+    "widthUm": 102000,
+    "heightUm": 59000,
+    "columns": 1,
+    "columnGapUm": null,
+    "rowGapUm": null,
+    "shape": "rectangle",
+    "material": "direct-thermal",
+    "models": [],
+    "source": "https://download.dymo.com/dymo/technical-data-sheets/230305_DYMO_LW_Rolls_Technical_Data_Sheet_v7.pdf#page=1",
+    "publishedSize": "102 × 59 mm",
+    "status": "unverified"
+  }
+]

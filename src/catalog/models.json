@@ -1,0 +1,149 @@
+[
+  {
+    "id": "lw-5xl",
+    "name": "LabelWriter 5XL",
+    "connections": [
+      "usb",
+      "ethernet"
+    ],
+    "mediaType": "roll",
+    "recognizedRollRequired": true,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lw-550",
+    "name": "LabelWriter 550",
+    "connections": [
+      "usb"
+    ],
+    "mediaType": "roll",
+    "recognizedRollRequired": true,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lw-550-turbo",
+    "name": "LabelWriter 550 Turbo",
+    "connections": [
+      "usb",
+      "ethernet"
+    ],
+    "mediaType": "roll",
+    "recognizedRollRequired": true,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lw-450-twin",
+    "name": "LabelWriter 450 Twin Turbo",
+    "connections": [
+      "usb"
+    ],
+    "mediaType": "dual-roll",
+    "recognizedRollRequired": false,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lw-450-duo",
+    "name": "LabelWriter 450 Duo",
+    "connections": [
+      "usb"
+    ],
+    "mediaType": "roll-and-d1",
+    "recognizedRollRequired": false,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lw-450",
+    "name": "LabelWriter 450",
+    "connections": [
+      "usb"
+    ],
+    "mediaType": "roll",
+    "recognizedRollRequired": false,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lw-450-turbo",
+    "name": "LabelWriter 450 Turbo",
+    "connections": [
+      "usb"
+    ],
+    "mediaType": "roll",
+    "recognizedRollRequired": false,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lw-4xl",
+    "name": "LabelWriter 4XL",
+    "connections": [
+      "usb"
+    ],
+    "mediaType": "roll",
+    "recognizedRollRequired": false,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lw-wireless",
+    "name": "LabelWriter Wireless",
+    "connections": [
+      "usb",
+      "wifi"
+    ],
+    "mediaType": "roll",
+    "recognizedRollRequired": false,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lm-500ts",
+    "name": "LabelManager 500TS",
+    "connections": [
+      "usb"
+    ],
+    "mediaType": "d1",
+    "recognizedRollRequired": false,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lm-420p",
+    "name": "LabelManager 420P",
+    "connections": [
+      "usb"
+    ],
+    "mediaType": "d1",
+    "recognizedRollRequired": false,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lm-280",
+    "name": "LabelManager 280",
+    "connections": [
+      "usb"
+    ],
+    "mediaType": "d1",
+    "recognizedRollRequired": false,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  },
+  {
+    "id": "lm-640cb",
+    "name": "LabelManager Executive 640CB",
+    "connections": [
+      "usb",
+      "bluetooth"
+    ],
+    "mediaType": "d1",
+    "recognizedRollRequired": false,
+    "source": "https://www.dymo.com/online-support.html",
+    "status": "unverified"
+  }
+]
