@@ -6,7 +6,7 @@
     <title>DymoCraft — Free your DYMO printers</title>
     <meta
       name="description"
-      content="DymoCraft is a 100% offline desktop label editor built to liberate DYMO thermal printers. Direct USB (CUPS) & LAN (IPP/IPPS) printing on macOS."
+      content="DymoCraft is a 100% offline desktop label editor built to liberate DYMO thermal printers. Direct USB (CUPS) & LAN (IPP/IPPS) printing for macOS, Windows, and Linux."
     />
     <meta property="og:title" content="DymoCraft — Free your DYMO printers" />
     <meta
@@ -376,6 +376,26 @@
         display: block;
       }
 
+      .spec-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 18px;
+      }
+
+      .spec-pill {
+        display: inline-flex;
+        align-items: center;
+        padding: 5px 12px;
+        border-radius: var(--radius-pill);
+        background: var(--pill-bg);
+        border: 1px solid var(--card-border);
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: 0.01em;
+        color: var(--text-secondary);
+      }
+
       /* Downloads Strip */
       .downloads {
         background: var(--surface);
@@ -531,6 +551,7 @@
         <a class="nav-brand" href="#">DymoCraft</a>
         <div class="nav-links">
           <a class="nav-link" href="#features">Features</a>
+          <a class="nav-link" href="#network">Network</a>
           <a class="nav-link" href="#download">Download</a>
           <a class="nav-link" href="https://github.com/iamvaleriofantozzi/DymoCraft">GitHub</a>
           <a class="nav-cta" href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/latest">Download</a>
@@ -540,7 +561,7 @@
 
     <main>
       <section class="hero">
-        <p class="eyebrow">DymoCraft 0.1 · 100% Offline for macOS</p>
+        <p class="eyebrow">DymoCraft 0.1 · 100% Offline for macOS, Windows &amp; Linux</p>
         <h1 class="display">Free your DYMO printers.</h1>
         <p class="lead">
           A native desktop label editor built with Tauri and Rust. Design true-to-scale labels, calibrate offsets to the
@@ -549,7 +570,7 @@
 
         <div class="actions">
           <a class="btn btn-primary" href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/latest">
-            Download for macOS
+            Download DymoCraft
           </a>
           <a class="btn btn-secondary" href="https://github.com/iamvaleriofantozzi/DymoCraft">View on GitHub</a>
         </div>
@@ -590,14 +611,27 @@
             </div>
           </article>
 
-          <article class="card card-half reveal">
+          <article class="card card-wide reveal" id="network">
             <div>
-              <p class="card-eyebrow">Connectivity</p>
-              <h3>USB and LAN printing.</h3>
+              <p class="card-eyebrow">Local Network Mode</p>
+              <h3>Raspberry Pi + DYMO over LAN.</h3>
               <p>
-                Print directly through macOS CUPS or discover network queues automatically over IPP/IPPS with mDNS and
-                Bonjour — ideal for a Raspberry Pi print server.
+                Plug your DYMO into a Raspberry Pi running CUPS and place it anywhere in your studio or workshop.
+                DymoCraft automatically discovers shared queues over IPP/IPPS with mDNS and Bonjour — print wirelessly
+                from any computer on your local network, with zero cloud required.
               </p>
+              <div class="spec-row" aria-label="Network features">
+                <span class="spec-pill">IPP / IPPS</span>
+                <span class="spec-pill">mDNS / Bonjour</span>
+                <span class="spec-pill">Raspberry Pi Print Server</span>
+                <span class="spec-pill">100% Local LAN</span>
+              </div>
+            </div>
+            <div class="card-wide-media">
+              <img
+                src="assets/lan-raspberry-pi.png"
+                alt="DYMO LabelWriter 450 Twin Turbo connected via USB to a Raspberry Pi local network print server with a MacBook Pro in the background"
+              />
             </div>
           </article>
 
@@ -606,8 +640,19 @@
               <p class="card-eyebrow">Hardware Control</p>
               <h3>Twin Turbo ready.</h3>
               <p>
-                Switch seamlessly between Left and Right rolls, trigger label feed directly from the app, and store
-                hierarchical print offsets per printer and media.
+                Switch seamlessly between Left and Right rolls and trigger label feed directly from the app — both over
+                direct macOS USB (CUPS) and shared network queues.
+              </p>
+            </div>
+          </article>
+
+          <article class="card card-half reveal">
+            <div>
+              <p class="card-eyebrow">Calibration</p>
+              <h3>Millimeter-precision offsets.</h3>
+              <p>
+                Store hierarchical print offsets scoped per machine, USB vs. Raspberry Pi IPP transport, roll, and label
+                format so every roll aligns identically.
               </p>
             </div>
           </article>
@@ -641,38 +686,39 @@
       <section class="section" id="download">
         <div class="downloads reveal">
           <p class="eyebrow">Release v0.1.0</p>
-          <h2 class="section-title">Get DymoCraft for macOS.</h2>
-          <p class="section-sub">Choose the Universal installer or the build tailored to your Mac architecture.</p>
+          <h2 class="section-title">Get DymoCraft.</h2>
+          <p class="section-sub">Native installers for macOS, Windows, and Linux — built cleanly on GitHub Actions.</p>
 
           <div class="download-grid">
             <a
               class="dl-tile"
               href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v0.1.0/DymoCraft_0.1.0_universal.dmg"
             >
-              <span class="dl-name">Universal (.dmg)</span>
+              <span class="dl-name">macOS Universal (.dmg)</span>
               <span class="dl-meta">Apple Silicon + Intel · 8.6 MB</span>
             </a>
             <a
               class="dl-tile"
-              href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v0.1.0/DymoCraft_0.1.0_aarch64.dmg"
+              href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v0.1.0/DymoCraft_0.1.0_x64_en-US.msi"
             >
-              <span class="dl-name">Apple Silicon (.dmg)</span>
-              <span class="dl-meta">M1 / M2 / M3 / M4 · 4.2 MB</span>
+              <span class="dl-name">Windows (.msi)</span>
+              <span class="dl-meta">x64 Installer · 4.3 MB</span>
             </a>
             <a
               class="dl-tile"
-              href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v0.1.0/DymoCraft_0.1.0_x64.dmg"
+              href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v0.1.0/DymoCraft_0.1.0_amd64.AppImage"
             >
-              <span class="dl-name">Intel Mac (.dmg)</span>
-              <span class="dl-meta">x86_64 · 4.6 MB</span>
+              <span class="dl-name">Linux (.AppImage)</span>
+              <span class="dl-meta">x86_64 · Also .deb &amp; .rpm</span>
             </a>
           </div>
 
           <p class="gatekeeper">
-            Community builds are ad-hoc signed. If macOS warns about an unidentified developer, right-click
-            <strong>DymoCraft.app → Open</strong> or allow it in <strong>System Settings → Privacy &amp; Security</strong>.
-            Verify checksums in
-            <a href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v0.1.0/SHA256SUMS">SHA256SUMS</a>.
+            macOS community builds are ad-hoc signed: right-click <strong>DymoCraft.app → Open</strong> or allow it in
+            <strong>System Settings → Privacy &amp; Security</strong>. Browse all installers (.exe, .deb, .rpm) and
+            verify
+            <a href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/download/v0.1.0/SHA256SUMS">SHA256SUMS</a>
+            on <a href="https://github.com/iamvaleriofantozzi/DymoCraft/releases/tag/v0.1.0">GitHub Releases</a>.
           </p>
         </div>
       </section>
