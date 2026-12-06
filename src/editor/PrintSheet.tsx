@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { addDestination, advanceLabel, discoverDestinations, cancelPrintJob, errorMessage, getPrintJob, listDestinations, savePdf, submitPrintJob, type Destination, type Roll } from "../platform/commands";
+import { addDestination, advanceLabel, discoverDestinations, cancelPrintJob, errorMessage, getPrintJob, isTauriRuntime, listDestinations, savePdf, submitPrintJob, type Destination, type Roll } from "../platform/commands";
 import { buildPrintRun } from "../print/buildPrintRun";
 import { exportPdf, rowWidth, type RecordData } from "../layout/resolveScene";
 import type { DymoDocument } from "../document/schema";
@@ -37,21 +37,53 @@ export function PrintSheet({ doc, records, preferredRoll, offsetConfig, onRollCh
   const roll = queue?.rolls.includes(preferredRoll) ? preferredRoll : queue?.rolls[0] ?? "none";
   const blockers = printBlockers(roll, queue);
   const compatible = blockers.length === 0;
+  const effectiveTransport = !isTauriRuntime() && queue?.transport === "local" ? "ipp" : queue?.transport;
   const resolvedOffset = resolveOffset(offsetConfig, {
-    transport: queue?.transport,
+    transport: effectiveTransport,
     printerId: queue?.id,
     roll,
     mediaId: doc.media.id,
   });
 
   useEffect(() => {
+    let active = true;
     dialog.current?.showModal();
     listDestinations().then(found => {
+      if (!active) return;
       setQueues(found);
       const initial = found[0];
       setId(initial?.id ?? "");
       keepRollFor(initial);
-    }).catch(error => setStatus(errorMessage(error))).finally(() => setBusy(false));
+    }).catch(error => {
+      if (active) setStatus(errorMessage(error));
+    }).finally(() => {
+      if (active) setBusy(false);
+    });
+
+    discoverDestinations().then(uris => {
+      if (!active || !uris.length) return;
+      uris.forEach(discoveredUri => {
+        addDestination(discoveredUri).then(dest => {
+          if (!active) return;
+          setQueues(prev => {
+            if (prev.some(existing => existing.id === dest.id)) return prev;
+            const next = [...prev, dest].sort((a, b) => Number(b.online !== false) - Number(a.online !== false));
+            return next;
+          });
+          setId(current => {
+            if (current) return current;
+            keepRollFor(dest);
+            return dest.id;
+          });
+        }).catch(() => {
+          // Ignore unreachable LAN printers during background discovery
+        });
+      });
+    }).catch(() => {
+      // Ignore mDNS errors during background discovery
+    });
+
+    return () => { active = false; };
   }, [doc.media.id]);
 
   // The roll chosen in the editor is the one printed. Only change it when the queue cannot feed it.

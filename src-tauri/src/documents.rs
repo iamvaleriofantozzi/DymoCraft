@@ -1,9 +1,7 @@
-use crate::print::types::AppError;
+use dymocraft_core::config::atomic_write;
+use dymocraft_core::print::types::AppError;
 use serde::Serialize;
-use std::{
-    io::{Read, Write},
-    path::Path,
-};
+use std::io::{Read, Write};
 use tauri_plugin_dialog::DialogExt;
 
 const LIMIT: u64 = 20 * 1024 * 1024;
@@ -12,17 +10,6 @@ const LIMIT: u64 = 20 * 1024 * 1024;
 pub struct OpenedDocument {
     pub extension: String,
     pub bytes: Vec<u8>,
-}
-
-pub(crate) fn atomic_write(
-    path: &Path,
-    write: impl FnOnce(&mut std::fs::File) -> std::io::Result<()>,
-) -> std::io::Result<()> {
-    let mut temporary = tempfile::NamedTempFile::new_in(path.parent().unwrap_or(Path::new(".")))?;
-    write(temporary.as_file_mut())?;
-    temporary.as_file_mut().sync_all()?;
-    temporary.persist(path)?;
-    Ok(())
 }
 
 #[tauri::command]
@@ -77,7 +64,7 @@ pub async fn save_pdf(
     name: String,
     bytes: Vec<u8>,
 ) -> Result<bool, AppError> {
-    crate::print::validate_pdf(&bytes)?;
+    dymocraft_core::print::validate_pdf(&bytes)?;
     save_file(app, name, "pdf", &bytes)
 }
 

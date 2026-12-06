@@ -1,0 +1,14 @@
+[workspace]
+members = [
+    "crates/dymocraft-core",
+    "crates/dymocraft-server",
+    "src-tauri",
+]
+resolver = "2"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true

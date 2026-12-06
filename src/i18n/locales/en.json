@@ -19,6 +19,8 @@
   "app.toolbar.preview": "Preview",
   "app.toolbar.offsets": "Offsets",
   "app.toolbar.offsetsTitle": "Configure print offsets",
+  "app.toolbar.settings": "Settings",
+  "settings.languageSubtitle": "Choose the interface language for DymoCraft",
   "app.toolbar.print": "Print",
   "app.tools.text": "Text",
   "app.tools.textDefault": "Text",

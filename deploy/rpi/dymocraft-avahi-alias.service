@@ -1,0 +1,14 @@
+[Unit]
+Description=Publish dymocraft.local mDNS alias via Avahi
+After=network-online.target avahi-daemon.service
+Wants=network-online.target
+Requires=avahi-daemon.service
+
+[Service]
+Type=simple
+ExecStart=/bin/sh -c 'IP=$(hostname -I | awk "{print \$1}"); exec /usr/bin/avahi-publish-address -R dymocraft.local "$IP"'
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

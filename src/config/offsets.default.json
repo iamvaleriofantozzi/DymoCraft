@@ -45,6 +45,27 @@
             }
           },
           "media": {}
+        },
+        "DYMO_LabelWriter_450_Twin_Turbo": {
+          "offset": {
+            "xMm": 0,
+            "yMm": 0
+          },
+          "rolls": {
+            "left": {
+              "xMm": 0,
+              "yMm": 0
+            },
+            "right": {
+              "xMm": -0.5,
+              "yMm": -2.5
+            },
+            "none": {
+              "xMm": 1.5,
+              "yMm": 0
+            }
+          },
+          "media": {}
         }
       }
     }

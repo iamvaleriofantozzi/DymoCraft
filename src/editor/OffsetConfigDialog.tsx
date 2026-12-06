@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Download, Plus, RotateCcw, Trash2, Upload, X } from "lucide-react";
+import { Check, Download, Globe, Plus, RotateCcw, SlidersHorizontal, Trash2, Upload, X } from "lucide-react";
 import mediaCatalog from "../catalog/media.json";
 import {
   parseOffsetConfig,
@@ -14,10 +14,13 @@ import {
   errorMessage,
   exportOffsetConfig,
   importOffsetConfig,
+  isTauriRuntime,
+  listDestinations,
+  type Destination,
   type Roll,
 } from "../platform/commands";
 import { useI18n } from "../i18n/I18nContext";
-import type { TranslationKey } from "../i18n";
+import type { Locale, TranslationKey } from "../i18n";
 
 interface CatalogMediaEntry {
   id: string;
@@ -51,6 +54,7 @@ function mediaDisplayName(mediaId: string): string {
 }
 
 export function OffsetConfigDialog({
+  initialTab = "offsets",
   config,
   currentMediaId,
   preferredRoll,
@@ -58,6 +62,7 @@ export function OffsetConfigDialog({
   onReset,
   onClose,
 }: {
+  initialTab?: "language" | "offsets";
   config: OffsetConfig;
   currentMediaId: string;
   preferredRoll: Roll;
@@ -65,12 +70,20 @@ export function OffsetConfigDialog({
   onReset: () => Promise<OffsetConfig>;
   onClose: () => void;
 }) {
-  const { t } = useI18n();
+  const { locale, locales, setLocale, t } = useI18n();
+  const [activeTab, setActiveTab] = useState<"language" | "offsets">(initialTab);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [draft, setDraft] = useState<OffsetConfig>(() => structuredClone(config));
   const [selectedMachineId, setSelectedMachineId] = useState<string>(
-    () => config.activeMachineId ?? config.machines[0]?.id ?? ""
+    () =>
+      config.activeMachineId ??
+      (!isTauriRuntime()
+        ? config.machines.find((m) => m.match?.transport === "ipp")?.id
+        : undefined) ??
+      config.machines[0]?.id ??
+      ""
   );
+  const [detectedPrinters, setDetectedPrinters] = useState<Destination[]>([]);
   const [selectedPrinterKey, setSelectedPrinterKey] = useState<string>("*");
   const [newPrinterId, setNewPrinterId] = useState("");
   const [mediaQuery, setMediaQuery] = useState("");
@@ -81,6 +94,21 @@ export function OffsetConfigDialog({
 
   useEffect(() => {
     dialogRef.current?.showModal();
+    let active = true;
+    listDestinations()
+      .then((found) => {
+        if (!active) return;
+        setDetectedPrinters(found);
+        if (found.length > 0) {
+          setSelectedPrinterKey((prev) => (prev === "*" ? found[0].id : prev));
+        }
+      })
+      .catch(() => {
+        // Ignore discovery errors inside offset settings dialog
+      });
+    return () => {
+      active = false;
+    };
   }, []);
 
   const machine = useMemo<MachineConfig>(
@@ -89,9 +117,9 @@ export function OffsetConfigDialog({
   );
 
   const printerKeys = useMemo(() => {
-    const keys = Object.keys(machine.printers);
-    return keys.includes("*") ? ["*", ...keys.filter((k) => k !== "*").sort()] : keys.sort();
-  }, [machine.printers]);
+    const keySet = new Set<string>(["*", ...Object.keys(machine.printers), ...detectedPrinters.map((d) => d.id)]);
+    return ["*", ...Array.from(keySet).filter((k) => k !== "*").sort()];
+  }, [machine.printers, detectedPrinters]);
 
   useEffect(() => {
     if (printerKeys.length > 0 && !printerKeys.includes(selectedPrinterKey)) {
@@ -99,7 +127,8 @@ export function OffsetConfigDialog({
     }
   }, [printerKeys, selectedPrinterKey]);
 
-  const activePrinter = machine.printers[selectedPrinterKey];
+  const hasExactPrinter = Boolean(machine.printers[selectedPrinterKey]);
+  const activePrinter = machine.printers[selectedPrinterKey] ?? machine.printers["*"];
   const configuredMediaIds = useMemo(
     () => Object.keys(activePrinter?.media ?? {}).sort(),
     [activePrinter]
@@ -180,9 +209,17 @@ export function OffsetConfigDialog({
     });
   }
 
+  function getOrSeedPrinter(m: MachineConfig, key: string) {
+    if (m.printers[key]) return m.printers[key];
+    if (key !== "*" && m.printers["*"]) {
+      return structuredClone(m.printers["*"]);
+    }
+    return { offset: { ...ZERO_OFFSET }, media: {} };
+  }
+
   function updatePrinterOffset(pair: OffsetPair) {
     updateMachine((m) => {
-      const target = m.printers[selectedPrinterKey] ?? { offset: { ...ZERO_OFFSET }, media: {} };
+      const target = getOrSeedPrinter(m, selectedPrinterKey);
       target.offset = pair;
       m.printers[selectedPrinterKey] = target;
       return m;
@@ -191,7 +228,7 @@ export function OffsetConfigDialog({
 
   function updatePrinterRoll(roll: Roll, pair: OffsetPair) {
     updateMachine((m) => {
-      const target = m.printers[selectedPrinterKey] ?? { offset: { ...ZERO_OFFSET }, media: {} };
+      const target = getOrSeedPrinter(m, selectedPrinterKey);
       target.rolls = { ...(target.rolls ?? {}), [roll]: pair };
       m.printers[selectedPrinterKey] = target;
       return m;
@@ -202,7 +239,7 @@ export function OffsetConfigDialog({
     const trimmed = mediaId.trim();
     if (!trimmed) return;
     updateMachine((m) => {
-      const target = m.printers[selectedPrinterKey] ?? { offset: { ...ZERO_OFFSET }, media: {} };
+      const target = getOrSeedPrinter(m, selectedPrinterKey);
       target.media = target.media ?? {};
       if (!target.media[trimmed]) {
         target.media[trimmed] = { offset: { ...ZERO_OFFSET } };
@@ -225,7 +262,7 @@ export function OffsetConfigDialog({
 
   function updateMediaOffset(mediaId: string, pair: OffsetPair) {
     updateMachine((m) => {
-      const target = m.printers[selectedPrinterKey] ?? { offset: { ...ZERO_OFFSET }, media: {} };
+      const target = getOrSeedPrinter(m, selectedPrinterKey);
       target.media = target.media ?? {};
       const entry = target.media[mediaId] ?? { offset: { ...ZERO_OFFSET } };
       entry.offset = pair;
@@ -333,29 +370,50 @@ export function OffsetConfigDialog({
     >
       <header className="offset-header">
         <div className="offset-header-title">
-          <h2>{t("offset.title")}</h2>
-          <span className="offset-subtitle">{t("offset.subtitle")}</span>
+          <h2>{t("app.toolbar.settings")}</h2>
+          <div className="settings-tabs" role="tablist" aria-label={t("app.toolbar.settings")}>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === "language"}
+              className={activeTab === "language" ? "active" : undefined}
+              onClick={() => setActiveTab("language")}
+            >
+              <Globe size={14} /> {t("app.language")}
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeTab === "offsets"}
+              className={activeTab === "offsets" ? "active" : undefined}
+              onClick={() => setActiveTab("offsets")}
+            >
+              <SlidersHorizontal size={14} /> {t("app.toolbar.offsets")}
+            </button>
+          </div>
         </div>
         <div className="offset-header-controls">
-          <label className="offset-active-select">
-            <span>{t("offset.activeProfile")}</span>
-            <select
-              value={draft.activeMachineId ?? ""}
-              onChange={(event) =>
-                setDraft((prev) => ({
-                  ...prev,
-                  activeMachineId: event.target.value || null,
-                }))
-              }
-            >
-              <option value="">{t("offset.autoByTransport")}</option>
-              {draft.machines.map((m) => (
-                <option key={m.id} value={m.id}>
-                  {m.name}
-                </option>
-              ))}
-            </select>
-          </label>
+          {activeTab === "offsets" && (
+            <label className="offset-active-select">
+              <span>{t("offset.activeProfile")}</span>
+              <select
+                value={draft.activeMachineId ?? ""}
+                onChange={(event) =>
+                  setDraft((prev) => ({
+                    ...prev,
+                    activeMachineId: event.target.value || null,
+                  }))
+                }
+              >
+                <option value="">{t("offset.autoByTransport")}</option>
+                {draft.machines.map((m) => (
+                  <option key={m.id} value={m.id}>
+                    {m.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
           <button
             type="button"
             className="offset-close-btn"
@@ -368,6 +426,33 @@ export function OffsetConfigDialog({
         </div>
       </header>
 
+      {activeTab === "language" ? (
+        <div className="settings-language-pane">
+          <section className="offset-card">
+            <div className="offset-card-head">
+              <div>
+                <h3>{t("app.language")}</h3>
+                <span className="offset-subtitle">{t("settings.languageSubtitle")}</span>
+              </div>
+            </div>
+            <div className="offset-card-rows">
+              {locales.map((item) => (
+                <button
+                  key={item.code}
+                  type="button"
+                  className={`settings-lang-row${locale === item.code ? " active" : ""}`}
+                  aria-pressed={locale === item.code}
+                  onClick={() => setLocale(item.code as Locale)}
+                >
+                  <span>{item.label}</span>
+                  {locale === item.code && <Check size={16} aria-hidden="true" />}
+                </button>
+              ))}
+            </div>
+          </section>
+        </div>
+      ) : (
+      <>
       <div className="offset-body">
         <aside className="offset-sidebar" aria-label={t("offset.machines")}>
           <div className="offset-sidebar-head">
@@ -507,13 +592,20 @@ export function OffsetConfigDialog({
                     onChange={(event) => setSelectedPrinterKey(event.target.value)}
                   >
                     {!printerKeys.includes("*") && <option value="*">{t("offset.printerDefault")}</option>}
-                    {printerKeys.map((key) => (
-                      <option key={key} value={key}>
-                        {key === "*" ? t("offset.printerAll") : key}
-                      </option>
-                    ))}
+                    {printerKeys.map((key) => {
+                      const detected = detectedPrinters.find((d) => d.id === key);
+                      return (
+                        <option key={key} value={key}>
+                          {key === "*"
+                            ? t("offset.printerAll")
+                            : detected
+                              ? detected.label
+                              : key}
+                        </option>
+                      );
+                    })}
                   </select>
-                  {activePrinter && (
+                  {hasExactPrinter && (
                     <button
                       type="button"
                       className="offset-danger-btn"
@@ -804,6 +896,8 @@ export function OffsetConfigDialog({
           </button>
         </div>
       </footer>
+      </>
+      )}
     </dialog>
   );
 }

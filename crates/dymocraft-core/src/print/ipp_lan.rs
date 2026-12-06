@@ -441,7 +441,7 @@ mod transport_tests {
                 socket.write_all(&body).unwrap();
             }
         });
-        tauri::async_runtime::block_on(async {
+        tokio::runtime::Runtime::new().unwrap().block_on(async {
             let job = submit(PrintRequest {
                 request_id: "proof".into(),
                 destination_id: uri,

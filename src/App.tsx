@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent } from "react";
-import { AlignCenter, AlignHorizontalJustifyCenter, AlignLeft, AlignRight, AlignVerticalJustifyCenter, Barcode, Bold, CalendarDays, Circle, ClipboardCopy, ClipboardPaste, Copy, Database, Eraser, Eye, FolderOpen, Globe, Hash, Image, Italic, Lock, Maximize2, Minus, Plus, Printer, QrCode, Redo2, Save, Scissors, SlidersHorizontal, Square, Type, Undo2 } from "lucide-react";
+import { AlignCenter, AlignHorizontalJustifyCenter, AlignLeft, AlignRight, AlignVerticalJustifyCenter, Barcode, Bold, CalendarDays, Circle, ClipboardCopy, ClipboardPaste, Copy, Database, Eraser, Eye, FolderOpen, Hash, Image, Italic, Lock, Maximize2, Minus, Plus, Printer, QrCode, Redo2, Save, Scissors, Settings, Square, Type, Undo2 } from "lucide-react";
 import { decodeDocument, encodeDocument } from "./document/codec";
 import { barcodeTypes, fontFamilies, imageModes, newDocument, type DymoDocument, type LabelObject } from "./document/schema";
 import { exportPdf, resolveScene, rowWidth, type RecordData } from "./layout/resolveScene";
 import { processThermalImage } from "./layout/thermalImage";
 import { buildPrintRun, layoutCell, usesFixedRow } from "./print/buildPrintRun";
-import { errorMessage, openDocument, removeImageBackground, saveDocument, savePdf } from "./platform/commands";
+import { errorMessage, getPlatformCapabilities, isTauriRuntime, openDocument, removeImageBackground, saveDocument, savePdf } from "./platform/commands";
 import { importDataFile, importRecords } from "./data/importRecords";
 import { importDymoDocument } from "./import/dymo";
 import { designMedia } from "./layout/mediaGeometry";
@@ -16,7 +16,7 @@ import { PrintSheet } from "./editor/PrintSheet";
 import { OffsetConfigDialog } from "./editor/OffsetConfigDialog";
 import { useOffsetConfig } from "./config/useOffsetConfig";
 import { useI18n } from "./i18n/I18nContext";
-import type { Locale, TranslationKey } from "./i18n";
+import type { TranslationKey } from "./i18n";
 import "./App.css";
 
 const tools = [
@@ -57,7 +57,7 @@ const imageModeLabelKeys: Record<typeof imageModes[number], TranslationKey> = {
 };
 
 export default function App() {
-  const { locale, bcp47, locales, setLocale, t } = useI18n();
+  const { bcp47, t } = useI18n();
   const mm = useMemo(() => new Intl.NumberFormat(bcp47, { maximumFractionDigits: 2 }), [bcp47]);
   const [doc, setDoc] = useState(newDocument);
   const editingMedia = designMedia(doc);
@@ -77,9 +77,17 @@ export default function App() {
   const [zoom, setZoom] = useState(1);
   const [preview, setPreview] = useState(false);
   const [printing, setPrinting] = useState(false);
-  const [configuringOffsets, setConfiguringOffsets] = useState(false);
+  const [settingsTab, setSettingsTab] = useState<"language" | "offsets" | null>(null);
   const { config: offsetConfig, saveConfig: saveOffsetConfigState, resetConfig: resetOffsetConfigState } = useOffsetConfig();
   const [removingBg, setRemovingBg] = useState(false);
+  const [supportsBackgroundRemoval, setSupportsBackgroundRemoval] = useState<boolean>(() => isTauriRuntime());
+  useEffect(() => {
+    let active = true;
+    getPlatformCapabilities().then(caps => {
+      if (active) setSupportsBackgroundRemoval(caps.supportsBackgroundRemoval);
+    });
+    return () => { active = false; };
+  }, []);
   const [roll, setRoll] = useState<"left" | "right">("right");
   const [showData, setShowData] = useState(false);
   const records = doc.records ?? emptyRecords;
@@ -263,7 +271,7 @@ export default function App() {
   }
   useEffect(() => {
     function keyboard(event: KeyboardEvent) {
-      if (printing || configuringOffsets) return;
+      if (printing || settingsTab) return;
       const key = event.key.toLowerCase();
       if (key === "escape") { cancelDrag(); return; }
       if (event.metaKey || event.ctrlKey) {
@@ -362,13 +370,7 @@ export default function App() {
         </details>
         <button aria-pressed={showData} onClick={() => setShowData(!showData)}><Database size={16}/> {t("app.toolbar.data")}{records.length ? ` (${records.length})` : ""}</button>
         <button aria-pressed={preview} onClick={() => setPreview(!preview)}><Eye size={16}/> {t("app.toolbar.preview")}</button>
-        <button title={t("app.toolbar.offsetsTitle")} aria-label={t("app.toolbar.offsetsTitle")} onClick={() => setConfiguringOffsets(true)}><SlidersHorizontal size={16}/> {t("app.toolbar.offsets")}</button>
-        <label className="lang-select" title={t("app.language")}>
-          <Globe size={15} aria-hidden="true"/>
-          <select aria-label={t("app.language")} value={locale} onChange={event => setLocale(event.target.value as Locale)}>
-            {locales.map(item => <option key={item.code} value={item.code}>{item.label}</option>)}
-          </select>
-        </label>
+        <button title={t("app.toolbar.settings")} aria-label={t("app.toolbar.settings")} onClick={() => setSettingsTab("language")}><Settings size={16}/> {t("app.toolbar.settings")}</button>
         <button className="primary" onClick={() => setPrinting(true)}><Printer size={16}/> {t("app.toolbar.print")}</button>
       </div>
     </header>
@@ -412,6 +414,7 @@ export default function App() {
             <div className="section-head"><h3>{t("app.inspector.thermalTitle")}</h3>
               <button type="button" disabled={selected.locked} onClick={() => updateObject({ imageMode: "dither", brightness: 0, contrast: 0, blackLevel: 128, ditherDpi: 300, invert: false })}>{t("app.inspector.reset")}</button>
             </div>
+            {supportsBackgroundRemoval && (
             <button type="button" disabled={selected.locked || removingBg || !selected.assetId || !doc.assets[selected.assetId]}
               onClick={async () => {
                 const src = selected.assetId ? doc.assets[selected.assetId] : undefined;
@@ -443,6 +446,7 @@ export default function App() {
                   setRemovingBg(false);
                 }
               }}><Eraser size={14}/> {removingBg ? t("app.inspector.removingBg") : t("app.inspector.removeBg")}</button>
+            )}
             <label>{t("app.inspector.mode")}<select value={selected.imageMode ?? "dither"} disabled={selected.locked} onChange={event => updateObject({ imageMode: event.target.value as LabelObject["imageMode"] })}>
               {imageModes.map(mode => <option key={mode} value={mode}>{t(imageModeLabelKeys[mode])}</option>)}
             </select></label>
@@ -524,15 +528,16 @@ export default function App() {
       </aside>
     </section>
     <input ref={imageInput} type="file" accept="image/png,image/jpeg" hidden onChange={loadImage}/>
-    {printing && <PrintSheet doc={doc} records={records} preferredRoll={roll} offsetConfig={offsetConfig} onRollChange={setRoll} onOpenOffsetConfig={() => setConfiguringOffsets(true)} onClose={() => setPrinting(false)}/>}
-    {configuringOffsets && (
+    {printing && <PrintSheet doc={doc} records={records} preferredRoll={roll} offsetConfig={offsetConfig} onRollChange={setRoll} onOpenOffsetConfig={() => setSettingsTab("offsets")} onClose={() => setPrinting(false)}/>}
+    {settingsTab && (
       <OffsetConfigDialog
+        initialTab={settingsTab}
         config={offsetConfig}
         currentMediaId={doc.media.id}
         preferredRoll={roll}
         onSave={saveOffsetConfigState}
         onReset={resetOffsetConfigState}
-        onClose={() => setConfiguringOffsets(false)}
+        onClose={() => setSettingsTab(null)}
       />
     )}
   </main>;
