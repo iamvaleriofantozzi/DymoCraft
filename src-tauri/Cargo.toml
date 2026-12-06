@@ -1,6 +1,6 @@
 [package]
 name = "dymocraft"
-version = "0.1.0"
+version = "0.2.0"
 description = "Offline desktop label editor for DYMO printers"
 authors = ["iamvaleriofantozzi"]
 license = "PolyForm-Noncommercial-1.0.0"
